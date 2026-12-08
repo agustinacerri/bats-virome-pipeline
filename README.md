@@ -8,12 +8,12 @@ and filtering of the hits to obtain a final table of viral contigs.
 
 ## Associated publication
 
-This pipeline was used in the following preprint:
+This pipeline was used in the following article:
 
-> Cerri A., Morro L., Zorec T. M., Montani M. E., Di Domenica V., Poljak M., Bolatti E. M., Giri A. A.
+> Cerri A., Morro L.S., Zorec T. M., Montani M. E., Di Domenica V., Poljak M., Bolatti E. M., Giri A. A.
 > *Virome Analysis of South American Arthropodophagous Bat Species With Sequence- and Profile-Based Homology Approaches Reveals Hidden RNA Virus Diversity.*
-> Preprints.org 2026, 202610.1900 (v1). https://www.preprints.org/manuscript/202610.1900
-> DOI: [10.20944/preprints202610.1900.v1](https://doi.org/10.20944/preprints202610.1900.v1)
+> Viruses, 18(11), 1289. 
+> DOI: [https://doi.org/10.3390/v18111289](https://doi.org/10.3390/v18111289)
 
 This repository contains the sequence-similarity workflow (trimming, assembly, BLASTn/DIAMOND classification and filtering). The profile-based (HMMER) searches, the viral dark matter analysis and the community-composition analyses described in the preprint are not included.
 
